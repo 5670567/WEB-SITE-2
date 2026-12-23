@@ -33,7 +33,6 @@ a {
 }
 
 input:focus {
-  /* outline: none; */
   border: 1px solid orangered;
 }
 
@@ -222,9 +221,102 @@ input:focus {
     padding-left: 60px;
 }
 
-.sec2_textes_head{
+.sec2_textes_head_1{
     font-size: 23px;
     font-weight: 600;
     margin-top: 55px;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
+}
+
+.sec2_phone_box{
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.fa-phone-volume{
+    margin-top: 2%;
+    margin-right: 2%;
+    font-size: 35px;
+}
+
+.sec2_phone_box{
+    width: 340px;
+    height: 54px;
+}
+
+.sec2_box_boxes_1{
+    display: flex;
+    flex-direction: column;
+}
+
+.sec2_box_text_1{
+    margin-bottom: 3%;
+}
+
+.sec2_box_text_2{
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sec2_box_text_2:hover{
+    color: orangered;
+}
+
+.sec2_box_text_3{
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sec2_box_text_3:hover{
+    color: orangered;
+}
+
+.sec2_textes_head_2{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.sec2_mail_box{
+    margin-top: 5%;
+}
+
+.fa-envelope{
+    margin-top: 2%;
+    margin-right: 2%;
+    font-size: 37px;
+}
+
+.sec2_box_text_4{
+    margin-bottom: 3%;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sec2_box_text_4:hover{
+    color: orangered;
+}
+
+
+
+
+.sec2_tower_box{
+    margin-top: 20px;
+}
+
+.sec2_textes_head_3{
+    font-size: 23px;
+    font-weight: 600;
+    margin-top: 55px;
+}
+
+.fa-landmark{
+    margin-top: 2%;
+    margin-right: 2%;
+    font-size: 37px;
+}
+
+.sec2_box_text_5{
+    margin-bottom: 3%;
+    transition: 0.3s;
+    cursor: pointer;
 }
