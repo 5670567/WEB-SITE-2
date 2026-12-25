@@ -59,6 +59,7 @@ footer{
 }
 
 .foot_box_1{
+    margin-top: 3%;
     width: 1170px;
     height: 400px;
     display: flex;
@@ -198,7 +199,7 @@ ul{
 
 .foot_box_2{
     width: 1170px;
-    height: 115px;
+    height: 50px;
     display: flex;
     align-items: center;
     justify-content: space-between;
