@@ -1000,6 +1000,11 @@ main{
     height: 133px;
     display: flex;
     align-items: center;
+    gap: 1px;
+}
+
+.sec9_BR{
+    border-right: 1px solid  rgb(206, 206, 206) ;
 }
 
 .sec9_boxes{
@@ -1041,4 +1046,56 @@ main{
 .sec9_icon:hover{
     background-color: rgba(255, 94, 0, 0.788);
     color: rgb(255, 255, 255, 0.788);
+}
+
+
+
+/* , (max-height: 1800px) */
+
+@media (max-width: 1600px){
+
+    main{
+        width: 99vw;
+    }
+
+    .sec1_box_2{
+        width: 80%;
+    }
+
+    .section6{
+        background-size: 100vw;
+    }
+
+    .sec7_text_box{
+        margin-top: -60px;
+    }
+
+    .sec7_green_text_box{
+        margin-bottom: 5%;
+    }
+
+    .sec7_green{
+        font-size: 17px;
+        margin-right: 7px;
+    }
+
+    .sec7_paragraph_1{
+        line-height: 30px;
+
+    }
+    
+    .sec7_paragraph_2{
+        line-height: 20px;
+        font-size: 15px;
+        margin-top: 5%;
+        margin-bottom: 5%;
+    }
+
+    .section8{
+        background-size: 100vw;
+    }
+
+    .sec8_boxes{
+        width: 480px;
+    }
 }

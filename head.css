@@ -122,7 +122,6 @@ header{
     position: absolute;
     top: 100%;
     width: 100%;
-    height: 250%;
     right: 1px;
     text-align: left;
 }
@@ -696,11 +695,6 @@ header{
 
 
 
-
-
-
-
-
 .sec00_third_boxes{
     width: 70%;
     height: 100%;
@@ -724,4 +718,93 @@ header{
 
 .sec00_number_2:hover{
     color: orangered;
+}
+
+
+
+
+@media (max-width: 1600px){
+
+    .head_menu_box{
+        font-size: 14px;
+    }
+    
+    .head_down{
+        margin-left: 10px;
+    }
+
+    .head_icon_number_1{
+        right: 17.70%;
+    }
+    
+    .head_icon_number_2{
+        right: 21.20%;
+    }
+
+    .sec0_truck_hover{
+        left: 440px;
+    }
+
+    .sec0_diffriend{
+        width: 2.4%;
+    }
+
+    .sec00_Shop_box{
+        left: -800%;
+        /* width: 1170px; */
+    }
+
+        .sec00_third_box{
+        width: 250px;
+    }
+
+    .sec00_menu_2{
+        font-size: 19px;
+        width: 120px;
+        margin-left: 10%;
+        margin-right: 5%;
+    }
+
+    .sec00_menu_box{
+        margin-left: 3%;
+    }
+    
+}
+
+
+
+
+@media (max-width: 400px){
+    .sec0_diffriend{
+        display: none;
+    }
+    .sec0_double_point{
+        display: none;
+    }
+    .head_serch{
+        display: none;
+    }
+
+    .sec00_menu_2{
+        display: none;
+    }
+
+    .sec00_third_box{
+        display: none;
+    }
+
+    .sec00_menu_box{
+        background-color: rgb(19, 155, 14);
+        width: 260px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+}
+
+.phone_head_menu{
+    font-size: 15px;
+    color: black;
 }
